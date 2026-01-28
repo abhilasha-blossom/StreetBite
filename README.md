@@ -1,5 +1,6 @@
 
 # 🍽️ StreetBite - Street Food Discovery Platform
+**Maintained by [Abhilasha Blossom](https://github.com/abhilasha-blossom)**
 
 ![Version](https://img.shields.io/badge/version-1.0.0-orange)
 ![Frontend](https://img.shields.io/badge/frontend-Vercel-black?logo=vercel)
